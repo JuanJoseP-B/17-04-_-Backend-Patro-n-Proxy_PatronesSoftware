@@ -1,0 +1,11 @@
+target/
+*.class
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+*.log
+frontend/
+node_modules/
+.DS_Store
